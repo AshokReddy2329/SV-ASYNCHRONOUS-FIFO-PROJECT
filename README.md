@@ -1,5 +1,4 @@
 
-<img width="1536" height="1024" alt="fifo" src="https://github.com/user-attachments/assets/7319e485-f97f-4b3b-b37d-b0d8c36c5ac5" />
 
 
 # Asynchronous FIFO – SystemVerilog (Dual-Clock Domain)
