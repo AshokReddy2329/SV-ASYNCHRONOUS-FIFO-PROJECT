@@ -128,6 +128,6 @@ Open the `fifo_intrf` wave group or add your signals manually.
 
 ## Author
 
-**Rakesh Magapu**  
+*ASHOK REDDY*  
 VLSI & Verification Engineer  
 Open for roles in Digital Design, Verification, and Frontend VLSI.
